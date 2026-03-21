@@ -1,0 +1,19 @@
+# Let Google Search access the site
+User-agent: *
+Allow: /
+
+# Block major AI scrapers since I'll have personal info on the website
+User-agent: GrokBot
+Disallow: /
+User-agent: xAI-Grok
+Disallow: /
+User-agent: Grok-DeepSearch
+Disallow: /
+User-agent: GPTBot
+Disallow: /
+User-agent: CCBot
+Disallow: /
+User-agent: anthropic-ai
+Disallow: /
+User-agent: Google-Extended
+Disallow: /

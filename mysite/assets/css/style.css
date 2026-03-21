@@ -1,0 +1,18 @@
+.main-diagram {
+  display: block;
+  margin: 0 auto;
+  width: 100%;
+}
+
+.caption {
+  text-align: center;
+  font-size: 0.9em;
+  color: #555;
+  display: block;
+}
+
+.medium-zoom-image--opened {
+    background-color: #ffffff;
+    padding: 8px;
+    border-radius: 8px;
+}

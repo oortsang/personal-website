@@ -1,0 +1,23 @@
+---
+layout: post
+title: "Multi-Frequency Progressive Refinement for Learned Inverse Scattering"
+date: 2025-04-15
+---
+
+![Diagram]({{"assets/research-projects/mfisnet_architecture_overview.png" | relative_url}})
+{:.main-diagram .zoomable style="width: 60%"}
+Overview of our MFISNet architecture (Multi-frequency Inverse Scattering Network). FYNet (from [Fan and Ying, 2022](http://dx.doi.org/10.4310/AMSA.2022.v7.n1.a2)) is a neural network architecture that takes in single-frequency measurements.
+{:.caption}
+
+_Note: this post has been added retroactively to the new website on March 20, 2026, but the paper was published in April 2025._
+
+The inverse scattering problem is a surprisingly challenging reconstruction task in wave-based imaging. In addition to enabling real-world applications---like medical imaging, remote sensing, and non-destructive testing---the inverse scattering problem is interesting to study as a classic example of an ill-posed, nonlinear inverse problem. The goal is to image the interior of an object based on how waves traveling through the object get scattered.
+
+In this work, we draw inspiration from a classical algorithm, recursive linearization, to design a neural network that breaks the problem into a sequence of easier sub-problems with the help of multi-frequency wave scattering measurements, and we find that this nearly halves the reconstruction error compared to a similar neural network only given single-frequency data. We also introduced a dataset featuring high-contrast scattering potentials designed to capture the highly nonlinear nature of the problem.
+
+
+The lead author on this work was [Owen Melia](https://meliao.github.io).
+
+- Paper: [Read here](https://doi.org/10.1016/j.jcp.2025.113809)
+- Code: [View on GitHub](https://github.com/meliao/MFISNets)
+- Data: [Download from Zenodo](https://doi.org/10.5281/zenodo.14514353)

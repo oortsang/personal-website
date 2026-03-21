@@ -1,0 +1,35 @@
+---
+layout: post
+title: "A Model-Guided Neural Network Method for Inverse Scattering"
+date: 2026-03-20
+---
+
+{% comment %}
+![Diagram]({{"assets/research-projects/hpscnn_architecture_top.svg" | relative_url}})
+{:.main-diagram style="width: 90%"}
+
+![Diagram]({{"assets/research-projects/hpscnn_architecture_bottom.svg" | relative_url}})
+{:.main-diagram style="width: 90%"}
+
+![Diagram]({{"assets/research-projects/hpscnn_architecture_both.svg" | relative_url}})
+{:.main-diagram style="width: 90%"}
+{% endcomment %}
+
+![Diagram]({{"assets/research-projects/hpscnn_architecture_both.svg" | relative_url}})
+{:.main-diagram .zoomable style="width: 100%"}
+
+Architecture of the proposed method. The top row depicts the overall structure, while the bottom row is a zoomed-in view of each refinement block. FYNet (from [Fan and Ying, 2022](http://dx.doi.org/10.4310/AMSA.2022.v7.n1.a2)) is a neural network architecture that takes in single-frequency measurements.
+{:.caption}
+
+
+_Note: this work is currently under review at the Journal of Computational Physics._
+
+The inverse scattering problem is a surprisingly challenging reconstruction task in wave-based imaging. In addition to enabling real-world applications---like medical imaging, remote sensing, and non-destructive testing---the inverse scattering problem is interesting to study as a classic example of an ill-posed, nonlinear inverse problem. The goal is to image the interior of an object based on how waves traveling through the object get scattered.
+
+In [our previous work]({{ site.baseurl }}{% link _posts/2025-04-15-MFISNets.markdown %}), we designed a neural network that performs the reconstruction task in a sequence of "progressive refinement" steps, each using wave scattering measurements of a higher frequency.
+
+For this project, we endow a neural network with physical knowledge, in the form of a numerical PDE solver (i.e., a physical simulator).
+This gives us a precise, reliable mapping from the current estimate of the scattering object back onto measurement space.
+Moreover, differentiating through the forward model tells the neural network how to update the estimate to better match the measurements. This quantity, the _gradient of measurement error_, provides physically-accurate feedback, while the learned components leverage it more efficiently than a classical optimization algorithm like Gauss-Newton.
+
+- Pre-print: [Read on arXiv](https://arxiv.org/pdf/2512.10123)
