@@ -22,9 +22,9 @@ Architecture of the proposed method. The top row depicts the overall structure, 
 {:.caption}
 
 
-_Note: this work is currently under review at the Journal of Computational Physics._
+_Note: this work has been accepted by the Journal of Computational Physics._
 
-The inverse scattering problem is a surprisingly challenging reconstruction task in wave-based imaging. In addition to enabling real-world applications---like medical imaging, remote sensing, and non-destructive testing---the inverse scattering problem is interesting to study as a classic example of an ill-posed, nonlinear inverse problem. The goal is to image the interior of an object based on how waves traveling through the object get scattered.
+The inverse scattering problem is a computationally challenging reconstruction task in wave-based imaging. In addition to enabling real-world applications---like medical imaging, remote sensing, and non-destructive testing---the inverse scattering problem is interesting to study as a classic example of an ill-posed, nonlinear inverse problem. The goal is to image the interior of an object based on how waves traveling through the object get scattered.
 
 In [our previous work]({{ site.baseurl }}{% link _posts/2025-04-15-MFISNets.markdown %}), we designed a neural network that performs the reconstruction task in a sequence of "progressive refinement" steps, each using wave scattering measurements of a higher frequency.
 
@@ -33,3 +33,5 @@ This gives us a precise, reliable mapping from the current estimate of the scatt
 Moreover, differentiating through the forward model tells the neural network how to update the estimate to better match the measurements. This quantity, the _gradient of measurement error_, provides physically-accurate feedback, while the learned components leverage it more efficiently than a classical optimization algorithm like Gauss-Newton.
 
 - Pre-print: [Read on arXiv](https://arxiv.org/pdf/2512.10123)
+- Code: [View on GitHub](https://github.com/oortsang/Model-Guided-ISP)
+- Data: [Download from Zenodo](https://doi.org/10.5281/zenodo.21939522)

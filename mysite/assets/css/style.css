@@ -16,3 +16,32 @@
     padding: 8px;
     border-radius: 8px;
 }
+
+.paper-list {
+  list-style: none;
+  margin-left: 0;
+}
+
+.paper-list li {
+  margin-bottom: 1.25em;
+}
+
+.paper-title {
+  font-weight: 600;
+}
+
+/* Footer: social links in one row */
+.footer-social {
+  width: 100%;
+}
+
+.footer-social .social-media-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5em 1.5em;
+  margin-bottom: 0;
+}
+
+.footer-social .social-media-list li + li {
+  padding-top: 0;
+}

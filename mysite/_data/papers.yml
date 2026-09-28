@@ -1,0 +1,20 @@
+# Papers, newest first. Rendered on /papers/ (papers.markdown).
+# Optional link fields: pdf, doi, code, data, post (a blog post URL).
+
+- title: "A Model-Guided Neural Network Method for the Inverse Scattering Problem"
+  authors: "O. Tsang, O. Melia, V. Charisopoulos, J. Hoskins, Y. Khoo, R. Willett"
+  venue: "Journal of Computational Physics (accepted); arXiv:2512.10123"
+  year: 2025
+  preprint: https://arxiv.org/pdf/2512.10123
+  code: https://github.com/oortsang/Model-Guided-ISP
+  data: https://doi.org/10.5281/zenodo.21939522
+  post: /blog/2026/03/20/hpscnn/
+
+- title: "Multi-Frequency Progressive Refinement for Learned Inverse Scattering"
+  authors: "O. Melia, O. Tsang, V. Charisopoulos, Y. Khoo, J. Hoskins, R. Willett"
+  venue: "Journal of Computational Physics 527, 113809"
+  year: 2025
+  paper: https://doi.org/10.1016/j.jcp.2025.113809
+  code: https://github.com/meliao/MFISNets
+  data: https://doi.org/10.5281/zenodo.14514353
+  post: /blog/2025/04/15/MFISNets/

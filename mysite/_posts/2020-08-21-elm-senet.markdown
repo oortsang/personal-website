@@ -4,6 +4,6 @@ title:  "Senet in Elm (Course Project)"
 date:   2020-08-21
 categories: jekyll update
 ---
-_Note: this post has been added retroactively to the new website on March 20, 2026, but the project is from Spring/Summer 2020._
+_Note: the project is from Spring/Summer 2020, and this post has been added retroactively as the website did not exist yet._
 
-In Spring 2020, I (and a classmate, Jeffrey Huang) wrote a web app in Elm for the Ancient Egyptian game Senet for the CS 223 Functional Programming course. Over the summer, I added an AI player that uses expectiminimax. Play [here](https://oortsang.github.io/Elm-Senet/Senet.html)!
+In Spring 2020, I (together with a classmate, Jeffrey Huang) wrote a web app in Elm for the Ancient Egyptian game Senet for the CS 223 Functional Programming course. Over the summer, I added an AI player that based on expectiminimax. Play [here](https://oortsang.github.io/Elm-Senet/Senet.html)!
